@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    font-size: xx-large;
+}
+
+#entradaTarefa {
+    color: white;
+    padding: 10px 0px 10px 0px;
+    margin: 10px 0px 10px 0;
+    background-color: #2b2b2b;
+    border-radius: 10px;
+    border-color: black;
+    border-style: none;
+}
+
+#botaoAddTarefa {
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px 10px 10px 10px;
+
+    background-color: #4050a7;
+    border-radius: 10px;
+    border-color: #4050a7;
+    border-style: none;
+}
+
+#tarefaItem {
+    transition: background-color .2s ease-out;
+}
+
+#listaTarefas {
+    margin: 10px;
+    list-style: none;
+}
+
+#botaoFiltroTodas {
+    color: white;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px 10px 10px 10px;
+
+    background-color: #2b2b2b;
+    border-radius: 10px;
+    border-color: #2b2b2b;
+    border-style: none;
+}
+
+#botaoFiltroConcluidas {
+    color: white;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px 10px 10px 10px;
+
+    background-color: #416d3c;
+    border-radius: 10px;
+    border-color: #2b2b2b;
+    border-style: none;
+}
+
+#botaoFiltroPendentes {
+    background-color: #943142;
+    color: white;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px 10px 10px 10px;
+
+    border-radius: 10px;
+    border-color: #2b2b2b;
+    border-style: none;
+}
